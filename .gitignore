@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated media outputs
+generated.png
+generated_*.png
+generated.wav
+generated.mp4
+
+# Local user inputs
+input.png
+
+# Model/cache directories
+.cache/
+
+# Secrets
+.env

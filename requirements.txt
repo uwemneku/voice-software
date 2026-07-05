@@ -1,0 +1,12 @@
+# Reproducible dependencies for this project (macOS + Apple Silicon MLX stack)
+numpy==2.4.6
+soundfile==0.14.0
+sounddevice==0.5.5
+huggingface_hub==1.22.0
+
+mlx==0.31.2
+mlx-metal==0.31.2
+mlx-lm==0.31.3
+mlx-audio==0.4.4
+mflux==0.18.0
+mlx-video @ git+https://github.com/Blaizzy/mlx-video.git@87db56a51758fefb748a359b90a5283bb8ba4837
