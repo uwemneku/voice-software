@@ -8,10 +8,8 @@ model = ZImageTurbo(model_path="carsenk/z-image-turbo-mflux-8bit")
 
 image = model.generate_image(
     seed=42,
-    image_path=Path("input.png"),
-    prompt="Make the mask black",
+    prompt="A woman sleeping on a bench in the park, photorealistic, cinematic lighting, ",
     num_inference_steps=5,
-    image_strength=0.35,
     width=1024,
     height=1024,
 )
